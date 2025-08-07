@@ -30,7 +30,7 @@ const SocialLinks = () => {
     },
     {
       name: "External",
-      link: portfolioConfig.socialLinks.external,
+      link: portfolioConfig.socialLinks.github, // Assuming this is the external link
       icon: <ExternalLink />,
     },
     {

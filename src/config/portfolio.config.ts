@@ -18,8 +18,8 @@ export const portfolioConfig = {
 
   // SEO Information
   seo: {
-    ogImage: "/og-image.png",
-    url: "/",
+    ogImage: "https://aviraj.fastadmission.in/og-image.png",
+    url: "https://aviraj.fastadmission.in",
     twitterHandle: "@aviraj0403",
     keywords: [
       "avi raj",
